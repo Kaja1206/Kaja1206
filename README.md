@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Kajadeeban 👋
 
-<!--
-**Kaja1206/Kaja1206** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate at IIT, Sri Lanka. I build web apps and backend services.
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg">
+  <img alt="My GitHub contribution graph as a snake" src="dist/github-contribution-grid-snake.svg">
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- **EduQuest:** a game-based learning platform (React, Node.js, MongoDB)
+
+## Stack
+React · Node.js · Express · MongoDB · Java · Spring Boot · Python
+
+## Pinned projects
+- [OOP-Backend](https://github.com/Kaja1206/OOP-Backend): Spring Boot backend in Java
+- [Real-Estate-Agent-WebApp](https://github.com/Kaja1206/Real-Estate-Agent-WebApp): React property listings site
+- [Academic-Progression-Analysis](https://github.com/Kaja1206/Academic-Progression-Analysis): Python progression outcome tool
+
+## Find me
+[LinkedIn](https://www.linkedin.com/in/kajadeeban/)
